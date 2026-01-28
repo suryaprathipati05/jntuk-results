@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>JNTUK Results</title>
+</head>
+<body style="font-family: Arial; text-align:center; margin-top:50px;">
+
+  <h2>JNTUK Results Portal</h2>
+
+  <input type="text" id="hall" placeholder="Enter Hall Ticket No">
+  <br><br>
+
+  <button onclick="openResult()">Get Result</button>
+
+  <script>
+    function openResult() {
+      let hall = document.getElementById("hall").value;
+      if (hall === "") {
+        alert("Enter Hall Ticket Number");
+        return;
+      }
+      window.open(
+        "https://jntukresults.edu.in/results/" + hall,
+        "_blank"
+      );
+    }
+  </script>
+
+</body>
+</html>
