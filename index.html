@@ -1,30 +1,82 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>JNTUK Results</title>
-</head>
-<body style="font-family: Arial; text-align:center; margin-top:50px;">
+<meta charset="UTF-8">
+<title>JNTUK Results</title>
 
-  <h2>JNTUK Results Portal</h2>
-
-  <input type="text" id="hall" placeholder="Enter Hall Ticket No">
-  <br><br>
-
-  <button onclick="openResult()">Get Result</button>
-
-  <script>
-    function openResult() {
-      let hall = document.getElementById("hall").value;
-      if (hall === "") {
-        alert("Enter Hall Ticket Number");
-        return;
-      }
-      window.open(
-        "https://jntukresults.edu.in/results/" + hall,
-        "_blank"
-      );
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        height: 100vh;
+        background: url("https://jntuk.edu.in/images/banner.jpg") no-repeat center center/cover;
+        position: relative;
     }
-  </script>
+
+    /* Dark overlay */
+    body::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0,0,0,0.55);
+        z-index: 1;
+    }
+
+    /* Top bar */
+    .topbar {
+        position: relative;
+        z-index: 2;
+        background: #111;
+        color: white;
+        padding: 12px;
+        text-align: center;
+        font-weight: bold;
+    }
+
+    /* Popup */
+    .popup {
+        position: absolute;
+        z-index: 3;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        background: white;
+        border-radius: 10px;
+        padding: 10px;
+        width: 220px;
+        text-align: center;
+        box-shadow: 0 0 20px black;
+    }
+
+    .popup img {
+        width: 100%;
+        border-radius: 10px;
+    }
+
+    .popup p {
+        margin: 5px 0 0;
+        font-size: 14px;
+        background: black;
+        color: white;
+        padding: 5px;
+        border-radius: 5px;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+    JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY KAKINADA
+</div>
+
+<div class="popup">
+    <img src="https://i.imgur.com/8Km9tLL.jpg" alt="Result Meme">
+    <p>results inkaaa raale bro 😅</p>
+</div>
 
 </body>
 </html>
